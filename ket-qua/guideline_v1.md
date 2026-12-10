@@ -1,4 +1,6 @@
-# Tóm tắt guideline 3D Cuboid
+# Guideline v1 · 3D Cuboid
+
+Bản v1 giữ nguyên v0, chỉ đổi các ý ghi trong mục 6 (changelog). Áp dụng cho vòng 2 và QC 5.
 
 Bản đầy đủ có hình minh họa: [3D_Cuboid_Annotation_Guideline.docx](3D_Cuboid_Annotation_Guideline.docx). File này là bản rút gọn để tra nhanh trong buổi lab. Chỗ nào bản đầy đủ khác với buổi lab hôm nay, làm theo mục 5 của file này.
 
@@ -15,8 +17,8 @@ Bản đầy đủ có hình minh họa: [3D_Cuboid_Annotation_Guideline.docx](3
 ## 2. Quy tắc cuboid
 
 1. **Hình dạng:** mỗi vật một cuboid riêng, bao trọn các điểm LiDAR của vật, gồm phần chìa ra (gương, thùng) và phần bị che suy luận được. Không bao dư quá mức. Kiểm đủ 6 mặt hộp sát điểm của vật.
-2. **Hướng.** Căn vạch đỏ ngắn (`+X` của cuboid) theo hướng xe di chuyển, hoặc về đầu xe nếu xe đứng yên. Đối chiếu ảnh camera để phân biệt đầu và đuôi xe. Với người đi bộ, căn theo hướng đi hoặc theo hướng mặt nếu đứng yên.
-3. **Đáy:** chạm mặt đường, không lơ lửng, không chìm.
+2. **Hướng.** Căn vạch đỏ ngắn (`+X` của cuboid) theo hướng xe di chuyển, hoặc về đầu xe nếu xe đứng yên. Đối chiếu ảnh camera để phân biệt đầu và đuôi xe. Với người đi bộ, căn theo hướng đi hoặc theo hướng mặt nếu đứng yên. **Yaw lệch không quá 30°.**
+3. **Đáy:** chạm mặt đường, không lơ lửng, không chìm. **Khoảng hở hoặc độ chìm không quá 0,3 m.**
 4. **Kiểm:** đối chiếu trên Top, Side, Front, rồi với ảnh camera.
 5. **Sai số cho phép** trên ba view: Car, Bus, Truck **±5%**; Pedestrian, Cyclist **±10%** so với kích thước đúng.
 6. **Vật thưa điểm:** thấy được khoảng 15–20% thể tích cuboid thì vẽ. Ít hơn thì chỉ vẽ khi có đủ cơ sở suy luận (ảnh camera rõ, hình dạng nhận ra được); không thì bỏ qua và ghi vào báo cáo.
@@ -36,8 +38,8 @@ Dùng để kiểm kích thước có hợp lý không, nhất là khi vật th�
 | Rơ-moóc sau đầu kéo | Truck | 8,0 – 16,0 | 2,50 – 2,60 | 3,50 – 4,10 |
 | Rơ-moóc nhỏ (sau xe con) | Truck | 2,0 – 5,0 | 1,50 – 2,20 | 0,80 – 2,50 |
 | Máy xúc, cần cẩu, xe lu | Truck | 4,0 – 12,0 | 2,00 – 3,20 | 2,50 – 4,00 |
-| Xe buýt thường | Bus | 10,0 – 12,5 | 2,50 – 2,60 | 3,00 – 3,50 |
-| Xe buýt nối toa | Bus | 17,0 – 18,5 | 2,50 – 2,60 | 3,00 – 3,40 |
+| Xe buýt thường | Bus | 10,0 – 12,5 | **2,50 – 2,90** | 3,00 – 3,50 |
+| Xe buýt nối toa | Bus | 17,0 – 18,5 | **2,50 – 2,90** | 3,00 – 3,40 |
 | Người lớn | Pedestrian | 0,4 – 0,9 | 0,5 – 0,9 | 1,50 – 1,95 |
 | Trẻ em | Pedestrian | 0,3 – 0,6 | 0,3 – 0,6 | 0,90 – 1,40 |
 | Xe đạp có người | Cyclist | 1,6 – 1,9 | 0,50 – 0,70 | 1,60 – 1,90 |
@@ -68,3 +70,11 @@ Guideline 3D Cuboid viết cho bài gán nhãn chính thức theo track. Hôm na
 | Bật chiếu box 3D lên ảnh camera bằng **biểu tượng màu vàng** | CVAT 2.82/2.83 của lớp **không có** nút này. Ảnh camera dùng để nhận loại vật và đầu, đuôi xe; kích thước đo ở Top, Side, Front; muốn thấy cuboid trên ảnh camera thì chạy `python scripts/lab.py preview` |
 
 Mọi quy tắc còn lại (class, hình dạng cuboid, hướng, đáy, sai số, vật thưa điểm) áp dụng nguyên.
+
+## 6. Changelog v0 → v1
+
+| # | Mục | Thay đổi | Mã đề xuất | Người duyệt |
+|---|---|---|---|---|
+| 1 | 2.2 Hướng | Thêm ngưỡng: yaw lệch không quá 30° | ĐX-01 | Thanh |
+| 2 | 2.3 Đáy | Thêm ngưỡng: khoảng hở hoặc độ chìm không quá 0,3 m | ĐX-02 | Thanh |
+| 3 | 3 Bảng 4.3 | Bus: nới chiều rộng lên 2,90 m (xe buýt trong dữ liệu VF rộng khoảng 2,90 m) | ĐX-03 | Thanh |
