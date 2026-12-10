@@ -1,6 +1,6 @@
-# Tóm tắt guideline 3D Cuboid
+# Guideline v0 · 3D Cuboid · Nhóm N001
 
-Bản đầy đủ có hình minh họa: [3D_Cuboid_Annotation_Guideline.docx](3D_Cuboid_Annotation_Guideline.docx). File này là bản rút gọn để tra nhanh trong buổi lab. Chỗ nào bản đầy đủ khác với buổi lab hôm nay, làm theo mục 5 của file này.
+Cuboid **Shape** trên từng frame, vật trong **≤ 50 m** (ưu tiên ≤ 30 m). Kiểm trên Top, Side, Front rồi đối chiếu ảnh camera. Mỗi dòng nhật ký ghi `ghi_chu` kèm Rule ID và số đo, ví dụ `R-N001-03: đáy cao 0,45 m ở Side view`.
 
 ## 1. Năm class, không thêm, không đổi tên
 
@@ -14,17 +14,18 @@ Bản đầy đủ có hình minh họa: [3D_Cuboid_Annotation_Guideline.docx](3
 
 ## 2. Quy tắc cuboid
 
-1. **Hình dạng:** mỗi vật một cuboid riêng, bao trọn các điểm LiDAR của vật, gồm phần chìa ra (gương, thùng) và phần bị che suy luận được. Không bao dư quá mức. Kiểm đủ 6 mặt hộp sát điểm của vật.
-2. **Hướng.** Căn vạch đỏ ngắn (`+X` của cuboid) theo hướng xe di chuyển, hoặc về đầu xe nếu xe đứng yên. Đối chiếu ảnh camera để phân biệt đầu và đuôi xe. Với người đi bộ, căn theo hướng đi hoặc theo hướng mặt nếu đứng yên.
-3. **Đáy:** chạm mặt đường, không lơ lửng, không chìm.
-4. **Kiểm:** đối chiếu trên Top, Side, Front, rồi với ảnh camera.
-5. **Sai số cho phép** trên ba view: Car, Bus, Truck **±5%**; Pedestrian, Cyclist **±10%** so với kích thước đúng.
-6. **Vật thưa điểm:** thấy được khoảng 15–20% thể tích cuboid thì vẽ. Ít hơn thì chỉ vẽ khi có đủ cơ sở suy luận (ảnh camera rõ, hình dạng nhận ra được); không thì bỏ qua và ghi vào báo cáo.
-7. **Occluded:** bật khi vật bị vật khác che một phần. Cuboid vẫn bao trọn phần suy luận được.
+| Rule ID | Quy tắc và tiêu chí đo | Mã lỗi |
+|---|---|---|
+| R-N001-01 | **Hình dạng:** mỗi vật một cuboid riêng, bao trọn điểm LiDAR của vật, gồm phần chìa ra (gương, thùng) và phần bị che suy luận được. Tâm hộp lệch tâm cụm điểm **≤ 0,3 m** trên Top view | E6, E7 |
+| R-N001-02 | **Hướng:** vạch đỏ `+X` theo hướng di chuyển, hoặc về đầu xe nếu đứng yên (xác định đầu, đuôi bằng ảnh camera). Người: theo hướng đi hoặc hướng mặt. Yaw lệch **≤ 30°** | E1 |
+| R-N001-03 | **Đáy:** chạm mặt đường; khoảng hở hoặc độ chìm **≤ 0,3 m** | E2 |
+| R-N001-04 | **Kích thước:** sai số trên ba view: Car, Bus, Truck **±5%**; Pedestrian, Cyclist **±10%**; nằm trong khoảng Bảng 4.3 | E3 |
+| R-N001-05 | **Vật thưa điểm:** thấy **≥ 15%** thể tích hộp thì vẽ. Ít hơn chỉ vẽ khi ảnh camera rõ, không thì bỏ qua và ghi `ghi_chu` | E5, E6 |
+| R-N001-06 | **Occluded:** bật khi vật bị vật khác che một phần; hộp vẫn bao trọn phần suy luận được | E8 |
+| R-N001-07 | **Car/Truck:** bán tải, van chở hàng, xe có thùng hàng → Truck; van, minivan, SUV chở người → Car. Đối chiếu dải kích thước Bảng 4.3 | E4 |
+| R-N001-08 | **Pedestrian/Cyclist:** dắt xe → Pedestrian; ngồi hoặc lái xe → Cyclist, hộp gồm cả người và xe | E4 (nặng) |
 
 ## 3. Bảng 4.3 — kích thước tham chiếu (mét)
-
-Dùng để kiểm kích thước có hợp lý không, nhất là khi vật thưa điểm. Point cloud và ảnh camera vẫn là bằng chứng chính.
 
 | Loại | Class | Dài | Rộng | Cao |
 |---|---|---|---|---|
@@ -44,27 +45,19 @@ Dùng để kiểm kích thước có hợp lý không, nhất là khi vật th�
 | Xe máy có người | Cyclist | 1,8 – 2,3 | 0,70 – 0,95 | 1,40 – 1,80 |
 | Xe ba bánh có người | Cyclist | 2,5 – 3,5 | 1,00 – 1,50 | 1,50 – 2,00 |
 
-## 4. Khi không chắc
+## 4. Mã lỗi
 
-Không đoán cho xong. Ghi lại frame, vị trí đại khái và loại nghi vấn vào báo cáo, rồi hỏi coach:
+| Mã | Lỗi | Cách nhận ra | Mức |
+|---|---|---|---|
+| E1 | Sai hướng | Lệch > 90° (ngược đầu); lệch 30°–90° | nặng; chính |
+| E2 | Sai đáy | Đáy lơ lửng hoặc chìm > 0,3 m | chính |
+| E3 | Sai kích thước | Một chiều lệch > 15% so với vật, hoặc ngoài Bảng 4.3 | chính |
+| E4 | Sai lớp | Car/Truck, Bus/Truck sai; Pedestrian ↔ Cyclist | chính; nặng |
+| E5 | Thiếu vật | Vật đủ điểm hoặc rõ trên camera trong 50 m mà không có hộp | nặng nếu ≤ 30 m, còn lại chính |
+| E6 | Hộp ma | Hộp không có vật thật (mặt đất, tường, cây) | chính |
+| E7 | Lệch tâm | Tâm lệch > 0,3 m so với cụm điểm | chính |
+| E8 | Sai occluded | Bật hoặc tắt sai theo R-N001-06 | nhẹ |
 
-| Loại nghi vấn | Ví dụ |
-|---|---|
-| UNCERTAIN_CLASS | Car hay Truck (van chở hàng, bán tải); Bus hay Truck; Pedestrian hay Cyclist (dắt xe hay đang lái) |
-| UNCERTAIN_SCOPE | Vật quanh ngưỡng 50 m; vật quá thưa điểm |
-| ATTRIBUTE_CHECK | Không chắc có occluded hay không |
-| LOW_VISIBILITY | Vật khó quan sát do đêm, mưa, ngược sáng, quá xa hoặc quá ít điểm |
+## 5. Khi không chắc
 
-## 5. Khác biệt giữa lab hôm nay và guideline đầy đủ
-
-Guideline 3D Cuboid viết cho bài gán nhãn chính thức theo track. Hôm nay bạn làm quen công cụ, nên:
-
-| Guideline đầy đủ | Lab Ngày 13 |
-|---|---|
-| Phạm vi ≤ 100 m | ≤ 50 m, ưu tiên ≤ 30 m |
-| Cuboid dạng Track, nội suy, khóa kích thước theo track; thuộc tính Outside, loại nghi vấn UNCERTAIN_TRACK | Cuboid dạng **Shape** trên từng frame. Frame của bạn không liên tiếp nhau nên không có nội suy, không dùng Outside hay UNCERTAIN_TRACK |
-| Khoảng 60 frame liên tiếp | 10 frame rời, 2 frame mỗi sequence |
-| Tạo issue trên CVAT cho ca không chắc | Ghi frame và mô tả vào báo cáo, hỏi coach |
-| Bật chiếu box 3D lên ảnh camera bằng **biểu tượng màu vàng** | CVAT 2.82/2.83 của lớp **không có** nút này. Ảnh camera dùng để nhận loại vật và đầu, đuôi xe; kích thước đo ở Top, Side, Front; muốn thấy cuboid trên ảnh camera thì chạy `python scripts/lab.py preview` |
-
-Mọi quy tắc còn lại (class, hình dạng cuboid, hướng, đáy, sai số, vật thưa điểm) áp dụng nguyên.
+Không đoán cho xong. Ghi frame, box_id và loại nghi vấn vào `ghi_chu`, rồi hỏi Coach: **UNCERTAIN_CLASS** (Car/Truck, Bus/Truck, Pedestrian/Cyclist), **UNCERTAIN_SCOPE** (quanh 50 m, quá thưa điểm), **ATTRIBUTE_CHECK** (không chắc occluded), **LOW_VISIBILITY** (đêm, mưa, ngược sáng, quá xa).

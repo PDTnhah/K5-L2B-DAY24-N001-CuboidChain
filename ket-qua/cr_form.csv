@@ -1,0 +1,4 @@
+de_xuat_id,rule_id,clip_frame,quy_tac_hien_tai,de_nghi,bang_chung,trang_thai,nguoi_duyet
+ĐX-01,R-N001-04,,"Kích thước nằm trong khoảng Bảng 4.3; Bus rộng 2,50 – 2,60 m","Khi vật là Bus trong dữ liệu VF, thì chiều rộng phải nằm trong 2,50 – 2,90 m, đạt sai số ±5% so với cụm điểm",,cho_duyet,
+ĐX-02,R-N001-05,,Thấy ≥ 15% thể tích hộp thì vẽ. Ít hơn chỉ vẽ khi ảnh camera rõ,"Khi hộp có dưới 5 điểm LiDAR, thì hộp chỉ được giữ nếu ảnh camera thấy rõ vật, đạt 0 hộp dưới 5 điểm không có ghi_chu",,cho_duyet,
+ĐX-03,R-N001-07,,"Bán tải, van chở hàng → Truck; van, minivan chở người → Car","Khi xe là van thùng kín không có cửa kính hông hàng sau, thì lớp phải là Truck, đạt 0 lỗi E4 Car/Truck ở van",,cho_duyet,
