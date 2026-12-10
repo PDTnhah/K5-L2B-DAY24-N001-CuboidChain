@@ -1,0 +1,142 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f00,,Pedestrian,Thái,Thanh,2,E5,nang,co,T,"K1 thêm hộp, ~22.4 m"
+1,L1,s01f00,,Pedestrian,Thái,Thanh,2,E5,nang,co,T,"K1 thêm hộp, ~22.1 m"
+1,L1,s01f00,,Cyclist,Thái,Thanh,2,E5,nang,co,T,"K1 thêm hộp, ~24.2 m"
+1,L1,s01f00,24925,Car,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f00,24926,Car,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f00,24928,Car,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f00,24929,Cyclist,Thái,Thanh,2,E1,nang,co,T,K1 sửa hộp T
+1,L1,s01f00,24929,Cyclist,Thái,Thanh,2,E3,chinh,co,T,K1 sửa hộp T
+1,L1,s01f00,24929,Cyclist,Thái,Thanh,2,E4,chinh,co,T,K1 sửa hộp T
+1,L1,s01f00,24929,Cyclist,Thái,Thanh,2,E7,chinh,co,T,K1 sửa hộp T
+1,L1,s01f00,24930,Car,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f00,24940,Car,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f00,25124,Pedestrian,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f00,25125,Pedestrian,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f00,25141,Cyclist,Thái,Giang,3,E3,chinh,co,K1,K2 sửa hộp K1
+1,L1,s01f00,25141,Cyclist,Thái,Giang,3,E7,chinh,co,K1,K2 sửa hộp K1
+1,L1,s01f10,,Bus,Thái,Thanh,2,E5,chinh,co,T,"K1 thêm hộp, ~47.6 m"
+1,L1,s01f10,24960,Car,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f40,,Cyclist,Thái,Thanh,2,E5,nang,co,T,"K1 thêm hộp, ~10.0 m"
+1,L1,s01f40,,Cyclist,Thái,Thanh,2,E5,nang,co,T,"K1 thêm hộp, ~11.0 m"
+1,L1,s01f50,25132,Cyclist,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f50,25133,Cyclist,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f50,25134,Cyclist,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f50,25135,Cyclist,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f50,25136,Cyclist,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f50,25137,Cyclist,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L1,s01f50,25138,Cyclist,Thái,Thanh,2,E6,chinh,co,T,K1 xóa hộp T
+1,L2,s02f00,4587,Car,Thanh,Giang,2,E3,chinh,co,T,K1 sửa hộp T
+1,L2,s02f00,4588,Car,Thanh,Đức,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L2,s02f00,4592,Car,Thanh,Giang,2,E3,chinh,co,T,K1 sửa hộp T
+1,L2,s02f00,4592,Car,Thanh,Đức,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L2,s02f10,4628,Car,Thanh,Đức,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L2,s02f10,4630,Car,Thanh,Đức,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L2,s02f10,4632,Car,Thanh,Giang,2,E2,chinh,co,T,K1 sửa hộp T
+1,L2,s02f10,4632,Car,Thanh,Đức,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L2,s02f10,4633,Car,Thanh,Đức,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L2,s02f20,4652,Car,Thanh,Giang,2,E3,chinh,co,T,K1 sửa hộp T
+1,L2,s02f20,4654,Car,Thanh,Giang,2,E3,chinh,co,T,K1 sửa hộp T
+1,L2,s02f20,4656,Car,Thanh,Đức,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L2,s02f20,4657,Car,Thanh,Đức,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L2,s02f20,4659,Car,Thanh,Đức,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L2,s02f20,4660,Car,Thanh,Đức,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L2,s02f20,4662,Car,Thanh,Giang,2,E1,nang,co,T,K1 sửa hộp T
+1,L2,s02f20,4662,Car,Thanh,Giang,2,E7,chinh,co,T,K1 sửa hộp T
+1,L2,s02f20,4662,Car,Thanh,Đức,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L2,s02f20,4669,Car,Thanh,Giang,2,E6,chinh,co,T,K1 xóa hộp T
+1,L2,s02f20,4671,Car,Thanh,Giang,2,E6,chinh,co,T,K1 xóa hộp T
+1,L2,s02f20,4674,Car,Thanh,Giang,2,E6,chinh,co,T,K1 xóa hộp T
+1,L2,s02f30,4683,Car,Thanh,Đức,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L2,s02f30,4686,Car,Thanh,Giang,2,E2,chinh,co,T,K1 sửa hộp T
+1,L2,s02f30,4686,Car,Thanh,Giang,2,E3,chinh,co,T,K1 sửa hộp T
+1,L2,s02f30,4686,Car,Thanh,Giang,2,E7,chinh,co,T,K1 sửa hộp T
+1,L2,s02f30,4689,Car,Thanh,Giang,2,E2,chinh,co,T,K1 sửa hộp T
+1,L2,s02f40,4702,Car,Thanh,Giang,2,E1,nang,co,T,K1 sửa hộp T
+1,L2,s02f50,4767,Car,Thanh,Đức,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L3,s03f00,15213,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f00,15215,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f00,15217,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f00,15219,Car,Giang,Đức,2,E4,chinh,co,T,K1 sửa hộp T
+1,L3,s03f00,15219,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f00,15220,Cyclist,Giang,Thái,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L3,s03f00,15221,Cyclist,Giang,Thái,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L3,s03f00,15223,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f00,15226,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f00,15227,Truck,Giang,Đức,2,E4,chinh,co,T,K1 sửa hộp T
+1,L3,s03f00,15227,Truck,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f10,15233,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f10,15234,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f10,15235,Car,Giang,Thái,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L3,s03f10,15237,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f10,15238,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f10,15242,Cyclist,Giang,Thái,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L3,s03f10,15243,Cyclist,Giang,Thái,3,E8,nhe,co,T,K2 sửa hộp K1
+1,L3,s03f10,15244,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f10,15245,Cyclist,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f10,15249,Pedestrian,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f10,15395,Truck,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f10,15396,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f20,,Pedestrian,Giang,Thái,3,E5,nang,co,T,"K2 thêm hộp, ~17.3 m"
+1,L3,s03f20,15255,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f20,15256,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f20,15259,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f20,15261,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f20,15262,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f20,15264,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f20,15265,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f20,15266,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f20,15269,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f20,15275,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f20,15279,Car,Giang,Thái,3,E6,chinh,co,T,K2 xóa hộp K1
+1,L3,s03f30,15309,Cyclist,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f40,15319,Cyclist,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f40,15340,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f40,15346,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f50,15358,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f50,15361,Car,Giang,Đức,2,E6,chinh,co,T,K1 xóa hộp T
+1,L3,s03f50,15370,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f50,15373,Cyclist,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f50,15375,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L3,s03f50,15380,Car,Giang,Đức,2,E8,nhe,co,T,K1 sửa hộp T
+1,L4,s04f00,3472,Cyclist,Đức,Thái,2,E3,chinh,co,T,K1 sửa hộp T
+1,L4,s04f00,3472,Cyclist,Đức,Thái,2,E4,nang,co,T,K1 sửa hộp T
+1,L4,s04f00,3472,Cyclist,Đức,Thái,2,E7,chinh,co,T,K1 sửa hộp T
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~7.5 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~25.4 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~16.9 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~4.8 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~41.0 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~26.5 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~48.4 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~37.2 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~16.5 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~36.3 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~8.1 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~22.6 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~14.9 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~11.5 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~19.7 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~32.8 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~39.7 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~40.4 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~42.6 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~48.8 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~9.1 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~20.4 m"
+1,L4,s04f30,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~1.1 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~36.3 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~8.1 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~22.6 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~14.9 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~11.5 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~19.7 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~32.8 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~39.7 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~40.4 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~42.6 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,chinh,co,T,"K1 thêm hộp, ~48.8 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~9.1 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~20.4 m"
+1,L4,s04f40,,Car,Đức,Thái,2,E5,nang,co,T,"K1 thêm hộp, ~1.1 m"
+1,L4,s04f40,3594,Car,Đức,Thanh,3,E6,chinh,co,T,K2 xóa hộp K1
