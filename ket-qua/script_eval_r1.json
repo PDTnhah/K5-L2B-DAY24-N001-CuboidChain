@@ -1,0 +1,114 @@
+{
+  "snapshot_da_chay": [
+    "r1_L1_K1.csv",
+    "r1_L1_T.csv",
+    "r1_L2_K1.csv",
+    "r1_L2_T.csv",
+    "r1_L3_K1.csv",
+    "r1_L3_T.csv",
+    "r1_L4_K1.csv",
+    "r1_L4_T.csv"
+  ],
+  "audit_so_duoc": 96,
+  "audit_ngoai_mau": {
+    "E5": 44,
+    "E8": 1
+  },
+  "co": 769,
+  "khop": 58,
+  "recall": 0.604,
+  "precision_toi_thieu": 0.075,
+  "theo_ma_loi": {
+    "E1": {
+      "audit": 3,
+      "co": 17,
+      "khop": 1,
+      "recall": 0.333,
+      "precision_toi_thieu": 0.059
+    },
+    "E2": {
+      "audit": 3,
+      "co": 90,
+      "khop": 2,
+      "recall": 0.667,
+      "precision_toi_thieu": 0.022
+    },
+    "E3": {
+      "audit": 8,
+      "co": 27,
+      "khop": 1,
+      "recall": 0.125,
+      "precision_toi_thieu": 0.037
+    },
+    "E4": {
+      "audit": 4,
+      "co": 0,
+      "khop": 0,
+      "recall": 0.0,
+      "precision_toi_thieu": null
+    },
+    "E6": {
+      "audit": 21,
+      "co": 31,
+      "khop": 2,
+      "recall": 0.095,
+      "precision_toi_thieu": 0.065
+    },
+    "E7": {
+      "audit": 5,
+      "co": 61,
+      "khop": 2,
+      "recall": 0.4,
+      "precision_toi_thieu": 0.033
+    },
+    "E8": {
+      "audit": 52,
+      "co": 543,
+      "khop": 50,
+      "recall": 0.962,
+      "precision_toi_thieu": 0.092
+    }
+  },
+  "theo_luat": {
+    "R_AXIS": {
+      "co": 14,
+      "khop": 1,
+      "precision_toi_thieu": 0.071
+    },
+    "R_DAY": {
+      "co": 90,
+      "khop": 2,
+      "precision_toi_thieu": 0.022
+    },
+    "R_OCCL": {
+      "co": 543,
+      "khop": 50,
+      "precision_toi_thieu": 0.092
+    },
+    "R_OVERLAP": {
+      "co": 16,
+      "khop": 0,
+      "precision_toi_thieu": 0.0
+    },
+    "R_PTS": {
+      "co": 15,
+      "khop": 2,
+      "precision_toi_thieu": 0.133
+    },
+    "R_REVERSE": {
+      "co": 3,
+      "khop": 0,
+      "precision_toi_thieu": 0.0
+    },
+    "R_SIZE": {
+      "co": 27,
+      "khop": 1,
+      "precision_toi_thieu": 0.037
+    },
+    "R_SPILL": {
+      "co": 61,
+      "khop": 2,
+      "precision_toi_thieu": 0.033
+    }
+  }
+}
