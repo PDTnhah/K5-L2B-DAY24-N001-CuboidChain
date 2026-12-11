@@ -1,26 +1,37 @@
 # QC5 — Quyết định lô N001 · Day 24
 
-## Quyết định: RELEASE
+## Quyết định hiện tại: HOLD
 
-### Phiếu đã tính
+Chưa đủ căn cứ để Release. Cần hoàn thành ba việc nêu dưới đây rồi cập nhật lại phiếu.
 
-- Nhóm/lớp: N001 · L2B. Nguồn frame: `ket-qua/schedule.csv`, 24 frame (6 mỗi phần việc). Guideline: v0. Người phụ trách QC5: Giang.
-- Snapshot đối chiếu: `r1_L1_K2.csv`–`r1_L4_K2.csv`; SHA256 bộ snapshot theo thứ tự L1→L4: `9F58CDCFAEC89A5F3CDA828696139A7480381A2AF0818B9A03EDA11C8DE06F54`.
-- Mẫu cuboid: 64 mẫu duy nhất — L1 31, L2 10, L3 12, L4 11. `dung_sai=no`: 64; `yes`: 0; chưa kết luận: 0; `ambiguous_pending=yes`: 0; khóa trùng: 0.
-- Mức lỗi: nặng 0, chính 0, nhẹ 0; tỷ lệ lỗi chính 0/64 = 0%.
-- Hạn ngạch: ít nhất mỗi phần việc 10/10; Truck/Bus 8 mẫu; dải 30–50 m có 23 mẫu.
-- Frame bẫy: 6 cuboid được chọn từ danh sách QC nhóm cung cấp: L1 `s01f00/24911`, `s01f00/24919`, `s01f00/24921`, `s01f00/25140`, `s01f10/24944`, `s01f50/25091`.
-- Quét E5: 4 frame đã lên danh sách, 4 đã quét, đủ L1–L4; E5 xác minh 0, gồm E5 nặng 0, E5 chính 0, ca chờ 0.
-- Đối chiếu phạm vi: 64/64 khóa frame/box nằm trong schedule và snapshot tương ứng; khoảng cách đều ≤50 m. Không phát hiện hàng trùng.
+### Bộ dữ liệu đối chiếu
 
-### Cách xử lý frame bẫy
+- Nhóm/lớp: N001 · L2B. Guideline: `ket-qua/guideline_v0.md`. QA lead: Giang.
+- Snapshot chuẩn đối chiếu: `r2_L1_K2.csv`, `r2_L2_K2.csv`, `r2_L3_K2.csv`, `r2_L4_K2.csv`.
+- SHA-256: L1 `4987E0C08F940EF2A6C19BA04254BBC227006223D5AD09ADC15083753524CEBE`; L2 `524F69222E055793A1CFD517A553F56CD10AF27FD62D0343BE7C00DA29F6F5F8`; L3 `273A4AED1FD5A5F407F60F9E6A45EEFD75D6F00E10F81C78F15302A6F09DD7D5`; L4 `6E7BB9E3E0A53C6253CC8951D0716EA4ACB2D3C570A473FF0A32D19AF0223C22`.
+- `qc5.csv`: 64 mẫu duy nhất; L1 31, L2 10, L3 12, L4 11. Đã kiểm khóa frame/box với K2; mẫu L4 `s04f30/3575` bị xóa dưới dạng hộp trùng và được ánh xạ sang hộp còn lại `s04f30/3527`.
+- Kết quả QC đang lưu: `no` 64, `yes` 0, chờ 0. Kết luận đã lưu từ lượt QC trước được giữ; lớp và khoảng cách được đồng bộ theo K2. Việc đồng bộ dữ liệu không có nghĩa toàn bộ 64 mẫu đã được xem lại trực quan sau K2.
+- Phân tầng mẫu hiện có: Truck/Bus 8; khoảng cách >30–50 m: 23. Mẫu đủ ≥60 và ≥10 cho mỗi phần việc.
+- Frame khó do Coach chỉ định: 0 đủ điều kiện. Coach không cung cấp danh sách frame bẫy; các dòng từng ghi “frame bẫy” được phân loại ngẫu nhiên/chưa rõ, không tính vào hạn ngạch Coach.
 
-Coach không cung cấp danh sách hoặc hướng dẫn frame bẫy. Theo chỉ đạo của người phụ trách QC5, sáu dòng được đánh dấu `frame bẫy` trong danh sách nhóm cung cấp được dùng làm nhóm mẫu bẫy cho phép tính QC5. Biên bản ghi rõ nguồn này là danh sách nhóm, không gán cho Coach.
+### Quét E5 theo frame
 
-### Các cập nhật hồ sơ
+- L1 `s01f40`: giữ kết quả quét trước; danh sách box không đổi giữa R1 K2 và R2 K2; 14 box.
+- L2 `s02f50`: giữ kết quả quét trước; danh sách box không đổi giữa R1 K2 và R2 K2; 6 box.
+- L3 `s03f20`: giữ kết quả quét trước; 36 box; không có phát hiện E5 mới trong biên bản hiện có.
+- L4 `s04f30`: **chờ quét lại**. R1 K2 có 37 box, R2 K2 có 19 box. CVAT local hiện chỉ có task L3 `D14-DAY24-N001-L3-A`, không có task L4 để xác nhận camera và BEV trên bộ K2. Chưa kết luận E5 cho frame này.
 
-- Đánh dấu sáu mẫu trap trong `qc5.csv`; bổ sung mẫu L1 `s01f50 / 25091` (Q055), kiểm số đo K2/Data-VF và ảnh cam05, kết quả `no`.
-- Ghi nhận 9 box đã được kiểm lại theo xác nhận của nhóm; giữ kết quả `no`.
-- Box Bus L3 `s03f30 / 15404` được đối chiếu với `rework_L3.csv`: 11.57×2.895×3.215 m, chiều rộng trong dải Bus 2.50–2.90 m.
+### Cổng script trên K2
 
-Với các số liệu trên, ngưỡng mẫu, độ phủ, nhật ký và lỗi đều đạt điều kiện Release trong phiếu QC5.
+- `flags.csv` được thay bằng hợp nhất cờ từ bốn snapshot K2: 285 cờ — L1 84, L2 43, L3 62, L4 96.
+- Theo mã lỗi: E1 8, E2 22, E3 7, E7 30, E8 218. Đây là cờ cần xem xét, không phải lỗi QC đã xác minh.
+- `audit_log_r2.csv`: 17 dòng có lỗi được ghi; đối chiếu chính xác frame/box/mã lỗi với cờ hiện hành cho kết quả `co_bi_script_co=khong` ở 17/17 dòng. Các lỗi đã sửa nên không còn cờ trên snapshot K2.
+- Hai dòng xóa hộp L4 (`s04f30/3562`, `s04f40/3591`) vẫn ghi chú người kiểm chưa duyệt; cần người kiểm xác nhận trước khi khóa hồ sơ.
+
+### Điều kiện để xét lại
+
+1. Có ít nhất 6 mẫu thuộc frame khó do Coach chỉ định, hoặc được Coach/lab chấp thuận rõ ràng một cách xử lý thay thế.
+2. Quét lại L4 `s04f30` bằng task/dữ liệu R2 K2 và ghi kết quả cùng bằng chứng vào `qc5-frames.csv`.
+3. Người kiểm xác nhận hai thao tác xóa L4 trong `audit_log_r2.csv`; sau đó đối chiếu lại nhật ký và quyết định.
+
+Không phát hiện lỗi nặng hay lỗi chính trong 64 kết quả QC hiện đang lưu. Tuy nhiên, các điều kiện hạn ngạch và quét frame chưa hoàn thành nên chưa thể Release.
