@@ -14,5 +14,5 @@
 "2","L2","s02f30","4688","Car","Thanh","Giang","3","E2","chinh","co","T","K2 sửa hộp K1. R-N001-03: đáy dịch -0,73 m ở Side view","khong"
 "2","L2","s02f40","4723","Car","Thanh","Giang","3","E2","chinh","co","T","K2 sửa hộp K1. R-N001-03: đáy dịch -0,48 m ở Side view","khong"
 "2","L2","s02f40","4723","Car","Thanh","Giang","3","E3","chinh","co","T","K2 sửa hộp K1. R-N001-04: h 1,56 -> 2,05 m (lệch 24%)","khong"
-"2","L4","s04f30","3562","Car","Đức","Thái","3","E6","chinh","co","T","R-N001-01: BEV-IoU 0,41 với 3528, 31 điểm (3528 có 84); kích thước trùng 3538 ở s04f40 → hộp chép. Xóa bởi AI theo yêu cầu Đức, Thái chưa duyệt","khong"
-"2","L4","s04f40","3591","Car","Đức","Thái","3","E6","chinh","co","T","R-N001-01: BEV-IoU 0,41 với 3538, yaw lệch 174°, 40 điểm (3538 có 73); kích thước trùng 3528 ở s04f30 → hộp chép. Xóa bởi AI theo yêu cầu Đức, Thái chưa duyệt","khong"
+"2","L4","s04f30","3562","Car","Đức","Thái","3","E6","chinh","co","T","R-N001-01: BEV-IoU 0,41 với 3528, 31 điểm (3528 có 84); kích thước trùng 3538 ở s04f40 → hộp chép. Xóa bởi AI theo yêu cầu Đức; người kiểm Thái đã xác nhận thao tác xóa.","khong"
+"2","L4","s04f40","3591","Car","Đức","Thái","3","E6","chinh","co","T","R-N001-01: BEV-IoU 0,41 với 3538, yaw lệch 174°, 40 điểm (3538 có 73); kích thước trùng 3528 ở s04f30 → hộp chép. Xóa bởi AI theo yêu cầu Đức; người kiểm Thái đã xác nhận thao tác xóa.","khong"
